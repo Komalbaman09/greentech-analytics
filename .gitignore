@@ -17,3 +17,10 @@ crash.log
 
 # IDE
 .vscode/
+
+# Secrets and credentials
+local.settings.json
+.aws/
+*.pem
+*.key
+credentials
