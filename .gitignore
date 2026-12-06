@@ -24,3 +24,6 @@ local.settings.json
 *.pem
 *.key
 credentials
+
+lambda_function.zip
+response.json
